@@ -15,6 +15,8 @@ See the image for reference. If you are done continue to the next Material_Guide
 - go into your AssetsBundle folder "Materials"
 - check and make sure a file named "bolt-texture.mat" is created and that it has a texture
 - add it to your AssetsBundle too!
+
+See the image for reference. If you are done continue to the Code Guide
 ![](https://github.com/DonnerPlays/ScrewablePartAPI/blob/master/Guide-Images/Unity-Guide_Materials.png)
 
 
