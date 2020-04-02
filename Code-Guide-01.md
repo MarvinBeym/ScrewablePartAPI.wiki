@@ -37,6 +37,10 @@ You first load your saveFile using the static function
                     }, 8, assets);
 `
 - At the top you load the saveFile. If it returns null then no saveFile could be loaded and the values defined below will be used.
+- the first parameter is your mod class (usually this)
+- the last parameter is your save file name (NO PATH, only the name + .extension) everything else is made automatically)
+
+Afther that:
 - then you create the Parts using the Constructor
 - the first value is your saveFile either null or it is a List.
 - then your gameObject where you want to attach the screws to. **This should always be your modapiPart.rigidPart!!!**
