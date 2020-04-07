@@ -17,8 +17,8 @@ so only call this ONCE with an array of all ScrewablePart
 ## Detecting Screwing:
 
 inside your Update()
-- add <ScrewablePart>.DetectBolting();
-- if you want to disable Detection just use a bool value that bypasses the DetectBolting()
+- add <ScrewablePart>.DetectScrewing();
+- if you want to disable Detection just use a bool value that bypasses the DetectScrewing()
 
 ![](https://github.com/DonnerPlays/ScrewablePartAPI/blob/master/Guide-Images/Code-Guide_Detecting.png)
 
