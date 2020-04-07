@@ -18,7 +18,7 @@ You first load your saveFile using the static function
 `
                 SortedList<String, Screws> screwListSave = ScrewablePart.LoadScrews(this, "test.txt");
 
-                exhaust_header_screwable = new ScrewablePart(screwListSave, turbocharger_big_exhaust_header_part.rigidPart,
+                                turbocharger_big_exhaust_header_screwable = new ScrewablePart(screwListSave, this, turbocharger_big_exhaust_header_part.rigidPart,
                     new Vector3[]
                     {
                         new Vector3(0.169f, 0.076f, -0.022f),   //Bolt1
@@ -29,24 +29,30 @@ You first load your saveFile using the static function
                     },
                     new Vector3[]
                     {
-                        new Vector3(90, 0, 0),   //Bolt1
-                        new Vector3(90, 0, 0),   //Bolt2
-                        new Vector3(90, 0, 0),   //Bolt3
-                        new Vector3(90, 0, 0),   //Bolt4
-                        new Vector3(90, 0, 0)  //Bolt5
-                    }, 8, assets);
+                        new Vector3(0, 0, 0),   //Bolt1
+                        new Vector3(0, 0, 0),   //Bolt2
+                        new Vector3(0, 0, 0),   //Bolt3
+                        new Vector3(0, 0, 0),   //Bolt4
+                        new Vector3(0, 0, 0)  //Bolt5
+                    }, 8, "screwable_nut");
 `
 - At the top you load the saveFile. If it returns null then no saveFile could be loaded and the values defined below will be used.
 - the first parameter is your mod class (usually this)
 - the last parameter is your save file name (NO PATH, only the name + .extension) everything else is made automatically)
 
-Afther that:
+After that:
 - then you create the Parts using the Constructor
 - the first value is your saveFile either null or it is a List.
+- then your mod class (usually this)
 - then your gameObject where you want to attach the screws to. **This should always be your modapiPart.rigidPart!!!**
 - the 4th/5th parameter is important!!! -> read below
 - the 5th parameter is the screw size -> so which wrench is needed.
-- the 6th parameter is your assetsBundle which is needed so the api can load the previously made prefab and material.
+- the 6th parameter is the screw model to use choose:
+"screwable_nut"    = the nut
+"screwable_screw1" = screw for screwdriver
+"screwable_screw2" = shortest screw used with wrench
+"screwable_screw3" = longest screw used with wrench
+
 
 > 3th/4th parameter:
 > - Here you declare the position of each screw/bolt based on the parentGameObject (so 0, 0, 0 is the center of the parent)
