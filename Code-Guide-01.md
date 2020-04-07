@@ -12,7 +12,7 @@ Please continue only if you have done the Unity Guide.
 
 ![](https://github.com/DonnerPlays/ScrewablePartAPI/blob/master/Guide-Images/Code-Guide_Declaring-ScrewablePart.png)
 
-## Loading and Creating the Screws/Bolts
+## Loading and Creating the Screws
 
 You first load your saveFile using the static function
 `
@@ -21,19 +21,19 @@ You first load your saveFile using the static function
                 turbocharger_big_exhaust_header_screwable = new ScrewablePart(screwListSave, this, turbocharger_big_exhaust_header_part.rigidPart,
                     new Vector3[]
                     {
-                        new Vector3(0.169f, 0.076f, -0.022f),   //Bolt1
-                        new Vector3(0.13f, 0.0296f, -0.022f),   //Bolt2
-                        new Vector3(-0.003f, 0.08f, -0.022f),   //Bolt3
-                        new Vector3(-0.137f, 0.0296f, -0.022f),   //Bolt4
-                        new Vector3(-0.174f, 0.076f, -0.022f)  //Bolt5
+                        new Vector3(0.169f, 0.076f, -0.022f),   //Screw1
+                        new Vector3(0.13f, 0.0296f, -0.022f),   //Screw2
+                        new Vector3(-0.003f, 0.08f, -0.022f),   //Screw3
+                        new Vector3(-0.137f, 0.0296f, -0.022f),   //Screw4
+                        new Vector3(-0.174f, 0.076f, -0.022f)  //Screw5
                     },
                     new Vector3[]
                     {
-                        new Vector3(0, 0, 0),   //Bolt1
-                        new Vector3(0, 0, 0),   //Bolt2
-                        new Vector3(0, 0, 0),   //Bolt3
-                        new Vector3(0, 0, 0),   //Bolt4
-                        new Vector3(0, 0, 0)  //Bolt5
+                        new Vector3(0, 0, 0),   //Screw1
+                        new Vector3(0, 0, 0),   //Screw2
+                        new Vector3(0, 0, 0),   //Screw3
+                        new Vector3(0, 0, 0),   //Screw4
+                        new Vector3(0, 0, 0)  //Screw5
                     }, 8, "screwable_nut");
 `
 - At the top you load the saveFile. If it returns null then no saveFile could be loaded and the values defined below will be used.
@@ -55,14 +55,14 @@ After that:
 
 
 > 3th/4th parameter:
-> - Here you declare the position of each screw/bolt based on the parentGameObject (so 0, 0, 0 is the center of the parent)
+> - Here you declare the position of each screw based on the parentGameObject (so 0, 0, 0 is the center of the parent)
 > and the rotation.
-> - For each bolt you want to have you create an new Vector
-> - in the example above 5 Bolts/Screws are created because the Length of the array is 5
+> - For each screw you want to have you create an new Vector
+> - in the example above 5 Screws are created because the Length of the array is 5
 >
 > To get the desired position create them with all 0 and when they are loaded use the Mods "DeveloperToolset" and NoClip (search them on racedepartment) to position them when ingame.
 >
 > DeveloperToolset guide:
-> press ctrl + Z to open the hud. then search for "BOLT" then adjust position and rotation to fit where you want the part to be. copy the values into the Vector(x, y, z).
+> press ctrl + Z to open the hud. then search for "SCREW" then adjust position and rotation to fit where you want the part to be. copy the values into the Vector(x, y, z).
 
 If done continue to Code Guide 02.
