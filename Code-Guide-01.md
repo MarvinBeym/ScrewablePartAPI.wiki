@@ -18,7 +18,7 @@ You first load your saveFile using the static function
 `
                 SortedList<String, Screws> screwListSave = ScrewablePart.LoadScrews(this, "test.txt");
 
-turbocharger_big_exhaust_header_screwable = new ScrewablePart(screwListSave, this, turbocharger_big_exhaust_header_part.rigidPart,
+                turbocharger_big_exhaust_header_screwable = new ScrewablePart(screwListSave, this, turbocharger_big_exhaust_header_part.rigidPart,
                     new Vector3[]
                     {
                         new Vector3(0.169f, 0.076f, -0.022f),   //Bolt1
@@ -64,7 +64,5 @@ After that:
 >
 > DeveloperToolset guide:
 > press ctrl + Z to open the hud. then search for "BOLT" then adjust position and rotation to fit where you want the part to be. copy the values into the Vector(x, y, z).
-
-![](https://github.com/DonnerPlays/ScrewablePartAPI/blob/master/Guide-Images/Code-Guide_Loading-CreatingPart.png)
 
 If done continue to Code Guide 02.
