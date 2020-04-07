@@ -18,7 +18,7 @@ You first load your saveFile using the static function
 `
                 SortedList<String, Screws> screwListSave = ScrewablePart.LoadScrews(this, "test.txt");
 
-                                turbocharger_big_exhaust_header_screwable = new ScrewablePart(screwListSave, this, turbocharger_big_exhaust_header_part.rigidPart,
+turbocharger_big_exhaust_header_screwable = new ScrewablePart(screwListSave, this, turbocharger_big_exhaust_header_part.rigidPart,
                     new Vector3[]
                     {
                         new Vector3(0.169f, 0.076f, -0.022f),   //Bolt1
